@@ -1,0 +1,13 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Personal Advent of Code inputs (all days)
+input.txt
+
+# Virtual environments
+.venv
