@@ -1,6 +1,4 @@
-import numpy as np
 import os
-from math import floor
 
 test = False
 if not test:
@@ -12,7 +10,7 @@ else:
 
 
 def integer_div(param: int, x: int) -> int:
-    return floor(x / param)
+    return x // param
 
 
 def mul(param: int, x: int) -> int:
@@ -26,8 +24,6 @@ def replace(params: tuple[int, int], x: int) -> int:
 
 
 def append(param: int, x: int) -> int:
-    if x == 0:
-        return param
     return x * 10 + param
 
 
